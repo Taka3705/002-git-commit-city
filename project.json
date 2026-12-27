@@ -5,10 +5,20 @@
   "slug": "git-commit-city",
   "description": "Gitコミット履歴のファイル別変更頻度を建物の高さ、ディレクトリを街区に変換するアイソメトリック都市可視化ツール。コミットを時系列再生し、街が発展する様子を観察できる。",
   "profile": "web",
-  "status": "in_progress",
+  "status": "completed",
   "estimatedHours": 9.5,
   "actualHours": 0.2,
-  "repository": null,
-  "releaseUrl": null,
-  "completedAt": null
+  "repository": "https://github.com/Taka3705/002-git-commit-city",
+  "releaseUrl": "https://taka3705.github.io/002-git-commit-city/",
+  "completedAt": "2026-12-27T19:07:26+09:00",
+  "verification": {
+    "testsPassed": 18,
+    "productionBuild": "passed",
+    "deploymentRun": "https://github.com/Taka3705/002-git-commit-city/actions/runs/52092129057",
+    "anonymousBrowser": "Chromium で HTTP 200、46 棟の描画、再生・一時停止・終点への移動を確認",
+    "mobileBrowser": "Chromium の 375px / DPR 2 でタップによる詳細表示を確認",
+    "buildingLimit": "架空ログの 205 パスを集計し、上位 200 棟を表示",
+    "playbackTotals": "再生終点の累積値が全期間集計と一致",
+    "userConfirmed": true
+  }
 }
