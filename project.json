@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "002",
+  "title": "Git Commit City",
+  "slug": "git-commit-city",
+  "description": "Gitコミット履歴のファイル別変更頻度を建物の高さ、ディレクトリを街区に変換するアイソメトリック都市可視化ツール。コミットを時系列再生し、街が発展する様子を観察できる。",
+  "profile": "web",
+  "status": "initialized",
+  "estimatedHours": 9.5,
+  "actualHours": null,
+  "repository": null,
+  "releaseUrl": null,
+  "completedAt": null
+}

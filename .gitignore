@@ -1,0 +1,13 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+!.env.example
+*.local
+node_modules/
+dist/
+coverage/
+.vite/
+git-city-input.txt
+*.git-city-input.txt
