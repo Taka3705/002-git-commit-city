@@ -17,5 +17,7 @@
 
 ## 公開後の確認
 
-- [ ] ユーザー承認後に静的サイトを公開し、第三者相当のブラウザで公開 URL を確認
+- [x] ユーザー承認後に GitHub Pages で公開し、ログイン情報のない Chromium で確認（2026-12-27）
+  - HTTP 200、CSS と JavaScript の読み込み、46 棟の描画、空の都市からの再生、一時停止、終点へのジャンプを確認。
+  - [公開サイト](https://taka3705.github.io/002-git-commit-city/) · [デプロイ結果](https://github.com/Taka3705/002-git-commit-city/actions/runs/52092129057)
 - [ ] ユーザーの完成・公開確認後に project.json と振り返りを更新
